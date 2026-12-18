@@ -1,0 +1,55 @@
+{
+  "name": "agh-mobile-question-fixes",
+  "version": "0.9.18",
+  "description": "Scoped question-card scrolling and touch-keyboard fixes as one bundled wiring skill.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Mobile question fixes",
+          "summary": "Scoped card scrolling styles plus the touch Enter newline rule, with wiring and rollback steps.",
+          "description": "Converts a browser-side question-card fix bundle into one skill that carries the scoped card CSS, the touch/native-bridge Enter decision, and the install/rollback contract for a host web client.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "移动端提问卡片修复",
+              "summary": "作用域内的卡片滚动样式与触摸回车换行规则，附接入与回滚步骤。",
+              "description": "把浏览器端的提问卡片修复包转换为一份技能：给出作用域内的卡片样式、触摸/原生桥下的回车判定，以及网页客户端的接入与回滚约定。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Mobile question fixes",
+      "summary": "Scoped card scrolling styles plus the touch Enter newline rule, with wiring and rollback steps.",
+      "description": "Converts a browser-side question-card fix bundle into one skill that carries the scoped card CSS, the touch/native-bridge Enter decision, and the install/rollback contract for a host web client.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "移动端提问卡片修复",
+          "summary": "作用域内的卡片滚动样式与触摸回车换行规则，附接入与回滚步骤。",
+          "description": "把浏览器端的提问卡片修复包转换为一份技能：给出作用域内的卡片样式、触摸/原生桥下的回车判定，以及网页客户端的接入与回滚约定。"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-mobile-question-fixes",
+  "version": "0.9.18",
+  "canonicalId": "npm:dsh-mobile-question-fixes@0.9.18",
+  "originRepo": "saya-ch/dsh-mobile",
+  "sourceDigest": "sha256:8d674d8892802de34cf95189bbed5c92b81ff094cc90a15a93a708b1b3b0ea23",
+  "candidateDigest": "sha256:12c6951651907493fd604ae02d550741dcd1da5abc59ae9526a61ee204c627e1",
+  "updatedAt": "2026-12-18T13:20:14.567Z"
+}
